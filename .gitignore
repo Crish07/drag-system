@@ -1,0 +1,11 @@
+.vscode/*
+.DS_Store
+
+node_modules
+dist
+
+.cspellcache
+.eslintcache
+
+pnpm-lock.yaml
+tsconfig.tsbuildinfo

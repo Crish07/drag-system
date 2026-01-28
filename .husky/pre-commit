@@ -1,0 +1,11 @@
+###
+ # @Description: git提交前执行配置
+ # @Author: Crish <chencrish07@gmail.com>
+ # @Date: 2026-01-28 11:35:52
+ # @LastEditors: Crish <chencrish07@gmail.com>
+ # @LastEditTime: 2026-01-28 16:48:44
+###
+
+#!/usr/bin/env bash
+
+npx lint-staged && pnpm spellcheck && pnpm typecheck

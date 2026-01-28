@@ -1,0 +1,59 @@
+{
+  "compilerOptions": {
+    /* 基础配置 - Language and Environment */
+    "target": "ES2018" /* 设置目标 JavaScript 版本，确保与大多数现代浏览器兼容 */,
+    "module": "ESNext" /* 使用最新的 ES 模块系统 */,
+    "lib": ["ESNext", "DOM", "DOM.Iterable"] /* 包含的类型库 */,
+    "jsx": "react-jsx" /* 使用新版 React JSX 转换（React 17+）*/,
+
+    /* 模块解析 - Module Resolution */
+    "moduleResolution": "node" /* 使用 Node.js 模块解析策略 */,
+    "baseUrl": "." /* 模块解析的基准目录 */,
+    "paths": {
+      "@/*": ["src/*"] /* 路径别名映射，简化导入语句 */
+    },
+    "resolveJsonModule": true /* 允许导入 JSON 文件 */,
+    "allowSyntheticDefaultImports": true /* 允许从没有默认导出的模块进行默认导入 */,
+    "esModuleInterop": true /* 启用 ES 模块互操作性 */,
+
+    /* 输出配置 - Emit */
+    "outDir": "./dist" /* 编译输出目录 */,
+    "rootDir": "./src" /* 源文件根目录 */,
+    "declaration": true /* 生成 .d.ts 类型声明文件，供 NPM 包使用者获得类型提示 */,
+    "declarationMap": true /* 生成声明文件的 source map，便于类型定义跳转 */,
+    "sourceMap": true /* 生成 source map 文件，便于调试 */,
+    "inlineSources": true /* 将源代码嵌入 source map 中 */,
+    "removeComments": false /* 保留注释，便于使用者理解代码 */,
+
+    /* 类型检查 - Type Checking */
+    "strict": true /* 启用所有严格类型检查选项 */,
+    "noImplicitReturns": true /* 函数必须显式返回所有代码路径 */,
+    "noFallthroughCasesInSwitch": true /* 禁止 switch 语句的 fallthrough */,
+    "noUncheckedIndexedAccess": true /* 索引访问返回类型包含 undefined */,
+    "noUnusedLocals": false /* 允许未使用的局部变量（开发时更灵活）*/,
+    "noUnusedParameters": false /* 允许未使用的参数（便于接口实现）*/,
+    "strictBindCallApply": true /* 严格检查 bind、call、apply 的参数类型 */,
+    "alwaysStrict": true /* 始终以严格模式解析代码 */,
+
+    /* 性能优化 - Performance */
+    "skipLibCheck": true /* 跳过库文件的类型检查，提升编译速度 */,
+
+    /* 其他配置 - Interop Constraints & Advanced */
+    "forceConsistentCasingInFileNames": true /* 强制文件名大小写一致 */,
+    "isolatedModules": true /* 确保每个文件可独立转译（适配 Babel、tsup 等工具）*/,
+    "downlevelIteration": true /* 为旧版本 JS 提供更准确的迭代器支持 */,
+    "importHelpers": false /* 不使用 tslib 辅助函数，保持包体积小 */,
+    "noErrorTruncation": true /* 不截断错误信息 */,
+    "preserveWatchOutput": true /* 保留 watch 模式下的输出 */,
+    "composite": false /* 不使用项目引用（单一项目配置）*/
+  },
+  "include": ["src"] /* 包含的源文件目录 */,
+  "exclude": [
+    "node_modules" /* 排除依赖包 */,
+    "dist" /* 排除构建输出 */,
+    "**/*.test.ts" /* 排除测试文件 */,
+    "**/*.test.tsx",
+    "**/*.spec.ts",
+    "**/*.spec.tsx"
+  ]
+}
